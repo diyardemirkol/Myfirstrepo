@@ -1,0 +1,53 @@
+Hızlı Başlangıç ​​Kılavuzu - Toplantı Asistanı
+Hızlı Başlangıç ​​(Türkçe)
+1. API Anahtarı Ayarla
+app.config.tsöğelerini aç ve OpenAI API anahtarını ekle:
+
+EXPO_PUBLIC_OPENAI_API_KEY: 'sk-proj-your-actual-api-key-here'
+2. Uygulamayı Başlat.
+npx expo start
+3. Telefonunda Aç
+iOS : Kamera ile QR kodu tara
+Android : Expo Go uygulaması ile QR kodu tara
+4. Kullanım
+Kayıt Yap : "Kayıt" butonu bas, konuş, "Durdur" ile kaydet
+Kayıtları Gör : Ana ekranda listelenir
+Detay : Kayda tıkla
+Transkript : "Transkript" butonu
+Özet : "Özet" butonu
+Soru Sor : Metin kutusu yaz, "Sor" butonuna bas
+Önemli Notlar
+🎙️Mikrofon izni gerekiyor
+📱 Geleneksel cihaz kullanımı (simülatör/emülatör kayıt yapmaz)
+🌐 İnternet bağlantısı gerekiyor (Transkripsiyon ve AI için)
+💰 OpenAI API kullanımı ücretsizdirdir
+Hızlı Başlangıç ​​(İngilizce)
+1. API Anahtarını Ayarlayın
+app.config.tsOpenAI API anahtarınızı açın ve ekleyin:
+
+EXPO_PUBLIC_OPENAI_API_KEY: 'sk-proj-your-actual-api-key-here'
+2. Uygulamayı başlatın
+npx expo start
+3. Telefonunuzda Açın
+iOS : Kamera ile QR kodunu tarayın
+Android : Expo Go uygulamasıyla QR kodunu tarayın
+4. Kullanım
+Kayıt : "Kayıt" düğmesine dokunun, konuşun, kaydetmek için "Durdur"a dokunun
+Kayıtları Görüntüle : Ana ekranda listelenir
+Ayrıntılar : Bir kayda dokunun
+Metne dönüştürün : "Metne dönüştür" düğmesine dokunun
+Özetle : "Özet" düğmesine dokunun
+Soru Sorun : Metin alanına yazın, "Sor"a dokunun
+Önemli Notlar
+🎙️ Mikrofon izni gerekli
+📱 Fiziksel cihaz kullanın (simülatör/emülatör kayıt yapmaz)
+🌐 İnternet bağlantısı gereklidir (Transkripsiyon ve AI için)
+💰 OpenAI API kullanımının maliyetleri vardır
+Sorun Giderme / Sorun Giderme
+Cache temizle / Clear cache
+npx expo start -c
+Paketleri yeniden yükle / Paketleri yeniden yükle
+rm -rf node_modules
+npm install
+iOS/Android izinleri / İzinler
+Uygulamayı ilk çalıştırdığında mikrofon izni ister. İzin ver. Uygulama ilk çalıştırmada mikrofon izni isteyecektir. İzin ver.
